@@ -13,4 +13,4 @@ r_session_info.txt
 
 # Stale root-level output files (should live in results/ only)
 *.pdf
-alpha_diversity.R
+/alpha_diversity.R
