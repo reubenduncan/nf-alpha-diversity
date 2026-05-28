@@ -1,3 +1,5 @@
+#!/usr/bin/env Rscript
+
 # load_feature_table.R
 # Shared ingestion helper for alpha diversity pipeline.
 # Returns a list with:

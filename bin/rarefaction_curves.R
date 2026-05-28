@@ -1,4 +1,5 @@
 #!/usr/bin/env Rscript
+
 # rarefaction_curves.R
 # Compute rarefaction curves and write the underlying data as a CSV.
 # No plots are produced here — see examples/plot_rarefaction_curves.R.

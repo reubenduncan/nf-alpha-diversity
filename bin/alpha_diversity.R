@@ -1,4 +1,5 @@
 #!/usr/bin/env Rscript
+
 # alpha_diversity.R
 # Main analysis script for alpha diversity calculation.
 # Supports BIOM, TSV, and GTDB input formats.

@@ -1,4 +1,5 @@
 #!/usr/bin/env Rscript
+
 # metric_correlation.R
 # Compute Spearman correlations between alpha diversity metrics.
 # Outputs a long-format CSV only — no plots.

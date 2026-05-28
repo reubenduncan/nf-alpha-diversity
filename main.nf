@@ -61,7 +61,7 @@ process ALPHA_DIVERSITY {
     def type_arg     = params.type           ? "--type  '${params.type}'"                    : ""
 
     """
-    Rscript alpha_diversity.R \\
+    alpha_diversity.R \\
         --feature_table    '${feature_table}'              \\
         --meta_table       '${meta_table}'                 \\
         --input_format     '${params.input_format}'        \\
@@ -101,7 +101,7 @@ process RAREFACTION_CURVES {
     def grp_arg = params.group ? "--group '${params.group}'" : ""
 
     """
-    Rscript rarefaction_curves.R \\
+    rarefaction_curves.R \\
         --feature_table    '${feature_table}'          \\
         --meta_table       '${meta_table}'             \\
         --input_format     '${params.input_format}'    \\
@@ -135,7 +135,7 @@ process SENSITIVITY_RAREFACTION {
     def grp_arg  = params.group ? "--group '${params.group}'" : ""
 
     """
-    Rscript sensitivity_rarefaction.R \\
+    sensitivity_rarefaction.R \\
         --feature_table      '${feature_table}'              \\
         --meta_table         '${meta_table}'                 \\
         --input_format       '${params.input_format}'        \\
@@ -166,7 +166,7 @@ process METRIC_CORRELATION {
 
     script:
     """
-    Rscript metric_correlation.R \\
+    metric_correlation.R \\
         --wide_csv   '${wide_csv}'     \\
         --label      '${params.label}' \\
         --output_dir '.'
@@ -188,7 +188,7 @@ process MERGE_PARQUET {
 
     script:
     """
-    Rscript merge_parquet.R \\
+    merge_parquet.R \\
         --label      '${params.label}' \\
         --output_dir '.'
     """
